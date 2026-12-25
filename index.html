@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>秦润林 · 我的大学生活</title>
-<meta name="description" content="秦润林的大学生活作品集：商业实践、工作经历、AI 与项目、成长与探索。">
+<title>秦润林 · 作品集｜AI 产品 · 产品助理</title>
+<meta name="description" content="秦润林的作品集：流程 SOP、内容运营、AI 工具落地、课程与技术基础。所有作品都能在这个页面上直接点开。">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%2312324C'/%3E%3Ctext x='16' y='22' font-size='18' font-family='serif' fill='%23F5F1E5' text-anchor='middle'%3E秦%3C/text%3E%3C/svg%3E">
 <link rel="stylesheet" href="css/style.css">
 <style>
@@ -34,7 +34,49 @@
   .chip span{font-size:11px; letter-spacing:.14em; color:var(--ink-3);}
   .chip:hover{background:var(--navy); color:#F6F2E7; border-color:var(--navy);}
   .chip:hover span{color:rgba(246,242,231,.7);}
-  @media (max-width:520px){ .now{border-radius:14px; font-size:12.5px;} }
+  /* 面试向：入门提示条 / 能力清单 / 代表作品 */
+  .intro-bar{
+    display:flex; flex-wrap:wrap; gap:6px 10px; align-items:baseline;
+    margin-top:16px; font-size:12.5px; color:var(--ink-3);
+  }
+  .intro-bar b{font-weight:600; color:var(--navy); letter-spacing:.04em;}
+
+  .cap-sec{padding:clamp(34px,5vw,56px) 0 0;}
+  .cap-list{margin:22px 0 0; padding:0; list-style:none; border-top:1px solid var(--line);}
+  .cap-row{
+    display:grid; grid-template-columns:56px 1fr; gap:18px;
+    padding:20px 0; border-bottom:1px solid var(--line);
+  }
+  .cap-no{font-family:var(--serif); font-size:13px; color:var(--ink-3); letter-spacing:.1em; padding-top:3px;}
+  .cap-row h3{margin:0 0 6px; font-size:15.5px; font-weight:600; font-family:var(--serif); letter-spacing:.02em;}
+  .cap-row p{margin:0; font-size:13.5px; line-height:1.75; color:var(--ink-2);}
+  .cap-ev{margin-top:9px; display:flex; flex-wrap:wrap; gap:6px 14px; font-size:12.5px;}
+  .cap-ev a{color:var(--navy); border-bottom:1px solid rgba(18,50,76,.28); padding-bottom:1px;}
+  .cap-ev a:hover{border-color:var(--navy);}
+  .cap-ev span{color:var(--ink-3); letter-spacing:.06em;}
+
+  .wk-grid{display:grid; grid-template-columns:repeat(auto-fill,minmax(250px,1fr)); gap:14px; margin-top:22px;}
+  .wk{
+    display:flex; flex-direction:column; justify-content:space-between; gap:16px;
+    padding:20px 20px 18px; border:1px solid var(--line); border-radius:10px;
+    background:var(--paper-2); transition:background .16s ease, border-color .16s ease, transform .16s ease;
+  }
+  .wk:hover{background:#fff; border-color:var(--line-2); transform:translateY(-2px);}
+  .wk-no{font-family:var(--serif); font-size:12px; letter-spacing:.14em; color:var(--ink-3);}
+  .wk h3{margin:8px 0 8px; font-size:16px; font-weight:600; font-family:var(--serif); line-height:1.45;}
+  .wk p{margin:0; font-size:13px; line-height:1.7; color:var(--ink-2);}
+  .wk-foot{display:flex; flex-wrap:wrap; gap:6px 8px; align-items:center; font-size:11.5px; color:var(--ink-3);}
+  .wk-foot i{font-style:normal; padding:3px 9px; border:1px solid var(--line); border-radius:999px;}
+  .wk-go{margin-top:2px; font-size:12px; letter-spacing:.1em; color:var(--navy);}
+
+  .cta-sec{padding:clamp(30px,4vw,44px) 0 0;}
+  .cta-box{border:1px solid var(--line); border-radius:12px; padding:clamp(20px,3vw,30px); background:var(--paper-2);}
+  .cta-box h2{margin:0 0 10px; font-size:16px; font-family:var(--serif); font-weight:600;}
+  .cta-box p{margin:0 0 10px; font-size:13.5px; line-height:1.8; color:var(--ink-2);}
+  .cta-links{display:flex; flex-wrap:wrap; gap:8px 16px; font-size:13px;}
+  .cta-links a{color:var(--navy); border-bottom:1px solid rgba(18,50,76,.28); padding-bottom:1px;}
+
+  @media (max-width:520px){ .now{border-radius:14px; font-size:12.5px;} .cap-row{grid-template-columns:38px 1fr; gap:12px;} }
 </style>
 </head>
 <body>
@@ -78,6 +120,8 @@
             <span>AI 产品 / 产品助理实习 · 2027 寒假起可到岗，1–3 月全职，开学后每周 5 天</span>
           </div>
 
+          <p class="intro-bar"><b>给面试官</b><span>往下依次是「我会什么 → 代表作品 → 实习经历 → 完整资料」，每一项后面挂的都是能直接点开的东西，不用另外要文件。</span></p>
+
           <div class="stats" aria-label="关键数字">
             <div><div class="stat-num">20<i>+ 家</i></div><span class="stat-lb">单日报名的探店商家</span></div>
             <div><div class="stat-num">4<i> 个班</i></div><span class="stat-lb">每周带的助教班</span></div>
@@ -114,11 +158,149 @@
     </div>
   </section>
 
+  <section class="cap-sec" aria-labelledby="cap-title">
+    <div class="wrap">
+      <div class="idx-head">
+        <h2 id="cap-title">我会什么</h2>
+        <span>CAPABILITIES · 六件事，每件都有东西可查</span>
+      </div>
+
+      <ol class="cap-list">
+        <li class="cap-row">
+          <span class="cap-no">01</span>
+          <div>
+            <h3>把反复做的事拆成 SOP</h3>
+            <p>一件每周都要做的活，先看哪一步在重复、哪一步必须有人判断，再把能固定的写成别人照做就能上手的步骤。探店、助教值班、简历投递三条流程都落成了成套手册。</p>
+            <p class="cap-ev"><span>可点开</span><a href="https://rainyland.github.io/tan-dian-sop/">探店 5 步手册</a><a href="https://rainyland.github.io/zhujiao-sop/">助教值班 SOP</a><a href="https://rainyland.github.io/delivery-sop/">投递 SOP</a></p>
+          </div>
+        </li>
+
+        <li class="cap-row">
+          <span class="cap-no">02</span>
+          <div>
+            <h3>从 0 跑一个内容账号</h3>
+            <p>抖音「Rainy」单词视频做了 43 期，选题、台本、画面、配音、字幕、发布一条线全自己走；方法是英文 → 画面 → 概念，一期一词，9:16 竖屏 9–15 秒。小红书探店一天报名 20 家以上，用四道门筛商家、台账盯出稿。</p>
+            <p class="cap-ev"><span>可点开</span><a href="https://rainyland.github.io/english-words-video/">单词视频 43 期合集</a><a href="https://rainyland.github.io/media-practice/">自媒体实践</a></p>
+          </div>
+        </li>
+
+        <li class="cap-row">
+          <span class="cap-no">03</span>
+          <div>
+            <h3>用 AI 把重复工作做成系统</h3>
+            <p>替茶叶品牌搭的多账号发布系统拆成六个模块：素材库、拼图流水线、文案引擎、发布、风控、调度；Python + Pillow 实现，17 项单元测试与端到端 dry-run 都跑通。日常也自己搭 AI 工作流出图、写文案、剪口播。</p>
+            <p class="cap-ev"><span>代码在私有仓库</span><a href="https://rainyland.github.io/zones.html">仓库清单与说明</a></p>
+          </div>
+        </li>
+
+        <li class="cap-row">
+          <span class="cap-no">04</span>
+          <div>
+            <h3>课程与技术基础</h3>
+            <p>信息管理与信息系统在读，数据结构、计算机组成与操作系统、数据库都按老师课件逐章过并整理成可复用的资料；Python 能写能调，数据处理与脚本是常用工具。</p>
+            <p class="cap-ev"><span>可点开</span><a href="https://rainyland.github.io/courses/">五门课 33 页资料</a><a href="https://rainyland.github.io/jizu-course/">计组作业集</a></p>
+          </div>
+        </li>
+
+        <li class="cap-row">
+          <span class="cap-no">05</span>
+          <div>
+            <h3>数据整理与统计</h3>
+            <p>概率论与数理统计、管理统计学两门课各做完整章复盘；习惯把散的数据变成能看的表：口径先定清楚，再算，最后写成一页能读懂的东西。</p>
+            <p class="cap-ev"><span>可点开</span><a href="https://rainyland.github.io/courses/">概率论 / 管理统计学</a></p>
+          </div>
+        </li>
+
+        <li class="cap-row">
+          <span class="cap-no">06</span>
+          <div>
+            <h3>文档与交付</h3>
+            <p>写过 33 页课程资料、8 页品牌提案 pptx、单组可打印的模卡 PDF：结构先立住，版式再跟上，交付出去的东西别人不需要再返工。</p>
+            <p class="cap-ev"><span>可点开</span><a href="https://rainyland.github.io/rainy-model-portfolio/">妆面模特模卡</a><a href="https://rainyland.github.io/zones.html">全部作品与仓库</a></p>
+          </div>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="cap-sec" aria-labelledby="wk-title">
+    <div class="wrap">
+      <div class="idx-head">
+        <h2 id="wk-title">代表作品</h2>
+        <span>SELECTED WORKS · 四个先看这几个</span>
+      </div>
+
+      <div class="wk-grid">
+        <a class="wk" href="https://rainyland.github.io/english-words-video/">
+          <div>
+            <span class="wk-no">WORK 01</span>
+            <h3>抖音单词视频 · 43 期</h3>
+            <p>独立完成选题、台本、画面、配音、字幕与发布，43 期成片全部归档，点开就能播。</p>
+          </div>
+          <div>
+            <div class="wk-foot"><i>内容运营</i><i>9:16 / 9–15s</i><i>43 期</i></div>
+            <div class="wk-go">打开合集 →</div>
+          </div>
+        </a>
+
+        <a class="wk" href="https://rainyland.github.io/jizu-course/">
+          <div>
+            <span class="wk-no">WORK 02</span>
+            <h3>计组五份作业集 + 五章复盘</h3>
+            <p>把老师五份作业逐题做出满分答案和给分点，再把 1–5 章复盘合成单页可打印资料。</p>
+          </div>
+          <div>
+            <div class="wk-foot"><i>课程整理</i><i>单页 HTML</i><i>可打印</i></div>
+            <div class="wk-go">打开作业集 →</div>
+          </div>
+        </a>
+
+        <a class="wk" href="https://rainyland.github.io/tan-dian-sop/">
+          <div>
+            <span class="wk-no">WORK 03</span>
+            <h3>探店执行手册</h3>
+            <p>搜帖挖新、过门判重、四件套报名、台账复盘、中签收口，五步写成一份别人能照做的流程。</p>
+          </div>
+          <div>
+            <div class="wk-foot"><i>流程设计</i><i>单日 20+ 家</i><i>5 步</i></div>
+            <div class="wk-go">打开手册 →</div>
+          </div>
+        </a>
+
+        <a class="wk" href="https://rainyland.github.io/rainy-model-portfolio/">
+          <div>
+            <span class="wk-no">WORK 04</span>
+            <h3>妆面模特模卡</h3>
+            <p>四组妆造作品，每组一套单组 PDF；拍、选、排、出模卡自己走完，是我的爱好区。</p>
+          </div>
+          <div>
+            <div class="wk-foot"><i>视觉与排版</i><i>4 组</i><i>PDF</i></div>
+            <div class="wk-go">打开模卡 →</div>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta-sec">
+    <div class="wrap">
+      <div class="cta-box">
+        <h2>看完这些，想聊就直接找我</h2>
+        <p>简历可以另外发一份 PDF；上面每一件作品都能直接点开，也可以按你想要的方向现场演示一遍过程。</p>
+        <div class="cta-links">
+          <a href="https://rainyland.github.io/work.html">实习经历时间线</a>
+          <a href="https://rainyland.github.io/zones.html">全部作品与仓库</a>
+          <a href="https://github.com/rainyland">GitHub @rainyland</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <section class="index" aria-labelledby="idx-title">
     <div class="wrap">
       <div class="idx-head">
         <h2 id="idx-title">四个分区</h2>
-        <span>ZONES · 01—04</span>
+        <span>ZONES · 完整资料在这</span>
       </div>
 
       <a class="idx-row" href="https://rainyland.github.io/media-practice/">
@@ -155,19 +337,6 @@
           <p class="idx-items"><span>助教</span><span>暑期实习</span><span>大二上实习</span><span>新东方</span></p>
         </div>
         <p class="idx-desc">起点是助教：每周六 4 个班，开工、四步流程、录表、收工都写成 SOP；后面还有暑假实习、大二上实习和寒假新东方，按时间线补齐中。</p>
-      </a>
-    </div>
-  </section>
-
-  <section class="index" aria-labelledby="works-entry">
-    <div class="wrap">
-      <a class="idx-row" href="works.html">
-        <span class="idx-num">★</span>
-        <div class="idx-main">
-          <h3 class="idx-title">作品集</h3>
-          <p class="idx-items"><span>AI 工作流</span><span>学情信息管理</span><span>个人网站</span></p>
-        </div>
-        <p class="idx-desc">简历“作品展示”里列的三件事，都在站里单独写了过程：AI 工作流、学情信息管理、个人网站。点进作品集查看。</p>
       </a>
     </div>
   </section>
