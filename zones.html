@@ -4,9 +4,23 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>四个分区 · 秦润林</title>
-<meta name="description" content="秦润林的大学生活四个分区：自媒体实践、课程学习、爱好探索、实习经历。">
+<meta name="description" content="秦润林的大学生活四个分区：自媒体实践、课程学习、爱好探索、实习经历，以及全部作品与仓库。">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%2312324C'/%3E%3Ctext x='16' y='22' font-size='18' font-family='serif' fill='%23F5F1E5' text-anchor='middle'%3E秦%3C/text%3E%3C/svg%3E">
 <link rel="stylesheet" href="css/style.css">
+<style>
+  /* 分区页专用：事实表 + 仓库清单 */
+  .facts-tbl{margin:18px 0 0; padding:0; list-style:none; display:grid; gap:10px;}
+  .facts-tbl li{display:grid; grid-template-columns:96px 1fr; gap:14px; align-items:baseline; font-size:13.5px; color:var(--ink-2);}
+  .facts-tbl li b{font-weight:500; color:var(--ink); font-family:var(--serif); font-size:13px; letter-spacing:.04em;}
+  .repo-sec{padding:clamp(28px,4vw,44px) 0 0;}
+  .repo-grid{display:grid; grid-template-columns:repeat(auto-fill,minmax(280px,1fr)); gap:14px; margin-top:18px;}
+  .repo{display:block; padding:16px 18px; border:1px solid var(--line); border-radius:10px; background:var(--paper-2); transition:background .16s ease, border-color .16s ease, transform .16s ease;}
+  .repo:hover{background:#fff; border-color:var(--line-2); transform:translateY(-2px);}
+  .repo h4{margin:0 0 4px; font-size:14.5px; font-weight:600; font-family:var(--serif);}
+  .repo p{margin:0; font-size:12.5px; color:var(--ink-3); line-height:1.6;}
+  .repo span{display:inline-block; margin-top:8px; font-size:11.5px; letter-spacing:.1em; color:var(--navy);}
+  @media (max-width:520px){ .facts-tbl li{grid-template-columns:1fr; gap:2px;} }
+</style>
 </head>
 <body>
 
@@ -32,7 +46,7 @@
       <div class="cover-l">
         <p class="eyebrow">INDEX · 四个分区</p>
         <h1 class="display"><span>做过的事，</span><span>分成四块放。</span></h1>
-        <p class="lead">自媒体实践、课程学习、爱好探索、实习经历。每一块单独一个入口页，里面的页面都能直接打开看，不用再翻聊天记录。</p>
+        <p class="lead">自媒体实践、课程学习、爱好探索、实习经历。每一块单独一个入口页，页面都能直接打开；下面按仓库把具体产出也列了一遍，看得见东西。</p>
       </div>
     </div>
   </section>
@@ -48,9 +62,9 @@
         <span class="idx-num">01</span>
         <div class="idx-main">
           <h3 class="idx-title">自媒体实践</h3>
-          <p class="idx-items"><span>小红书探店</span><span>抖音单词视频</span><span>执行手册</span></p>
+          <p class="idx-items"><span>小红书探店</span><span>抖音单词视频</span><span>评论代写 SOP</span></p>
         </div>
-        <p class="idx-desc">两个从零跑起来的账号：小红书探店 5 步执行手册（搜帖、过门、报名、台账、收口），抖音单词视频 43 期成片，一期一词、9:16 约 15 秒。</p>
+        <p class="idx-desc">小红书探店：一天报 20 家免费体验，用四道门筛商家、台账盯出稿，手册分 5 步。抖音「Rainy」单词视频 43 期，9:16 竖屏、9–15 秒，方法是英文 → 画面 → 概念。</p>
       </a>
 
       <a class="idx-row" href="https://rainyland.github.io/courses/">
@@ -59,16 +73,16 @@
           <h3 class="idx-title">课程学习</h3>
           <p class="idx-items"><span>计算机组成与操作系统</span><span>概率论与数理统计</span><span>管理统计学</span><span>管理信息系统</span><span>数据结构</span></p>
         </div>
-        <p class="idx-desc">五门课的复习资料汇总，共 33 个页面：计组的五份作业与 1–5 章复盘、概率论八章、管理统计学七章、管理信息系统速记与模拟卷、数据结构三章图文复盘。</p>
+        <p class="idx-desc">五门课 33 个页面，全部按老师课件口径整理：计组五份作业与 1–5 章复盘、概率论八章、管理统计学七章、管理信息系统速记与模拟卷、数据结构三章图文复盘。</p>
       </a>
 
       <a class="idx-row" href="https://rainyland.github.io/rainy-model-portfolio/">
         <span class="idx-num">03</span>
         <div class="idx-main">
           <h3 class="idx-title">爱好探索</h3>
-          <p class="idx-items"><span>妆面模特</span><span>造型记录</span></p>
+          <p class="idx-items"><span>妆面模特</span><span>四组妆造</span><span>单组模卡 PDF</span></p>
         </div>
-        <p class="idx-desc">妆面模特模卡：四组妆造与造型记录。纯粹是喜欢的事，不放进求职材料里，单独收在这里。</p>
+        <p class="idx-desc">妆面模特作品集，四组妆造各有方向：Y2K 浓妆（亚文化 / 创意彩妆）、棕发眼镜（文艺 / 学院）、盘发纱裙（新娘 / 形象片）、蓝格纹（少女 / 试色）。喜欢的事，单独放一区，不混进求职材料。</p>
       </a>
 
       <a class="idx-row" href="work.html">
@@ -77,8 +91,60 @@
           <h3 class="idx-title">实习经历</h3>
           <p class="idx-items"><span>助教</span><span>暑期实习</span><span>大二上实习</span><span>新东方</span></p>
         </div>
-        <p class="idx-desc">从大一下的助教开始，到暑假、大二上，再到寒假的新东方：每段写清做了什么、产出什么、对应作品集在哪。这一页正在按时间线重做，先看现有的工作经历与助教 SOP。</p>
+        <p class="idx-desc">起点是助教：每周六 4 个班，开工、四步流程、录表、收工全写进 SOP，换个人照着能上手。后面还有暑假实习、大二上实习与寒假新东方，按时间线补齐中。</p>
       </a>
+    </div>
+  </section>
+
+  <section class="repo-sec" aria-labelledby="repo-title">
+    <div class="wrap">
+      <div class="idx-head">
+        <h2 id="repo-title">作品与仓库</h2>
+        <span>REPOSITORIES · 按仓库列</span>
+      </div>
+
+      <div class="repo-grid">
+        <a class="repo" href="https://github.com/rainyland/jiangchenji-tea">
+          <h4>江陈记茶业 · 多账号发布系统</h4>
+          <p>素材库、拼图模板、文案引擎、多账号发布、风控、调度六大模块；Python + Pillow，17 项单测与端到端 dry-run 通过。</p>
+          <span>私有仓库</span>
+        </a>
+        <a class="repo" href="https://rainyland.github.io/tan-dian-sop/">
+          <h4>探店执行手册</h4>
+          <p>搜帖与挖新、过门与判重、四件套报名、台账与复盘、中签后收口，五步一页。</p>
+          <span>tan-dian-sop</span>
+        </a>
+        <a class="repo" href="https://rainyland.github.io/zhujiao-sop/">
+          <h4>助教手册</h4>
+          <p>值班全流程：开工、四步、录表、收工，含不同老师的差异做法与周日收尾。</p>
+          <span>zhujiao-sop</span>
+        </a>
+        <a class="repo" href="https://rainyland.github.io/english-words-video/">
+          <h4>抖音单词视频 · 43 期</h4>
+          <p>英文 → 画面 → 概念；9:16 / 720×1280，配音 + 字幕 + 词卡，成片全部归档可点播。</p>
+          <span>english-words-video</span>
+        </a>
+        <a class="repo" href="https://rainyland.github.io/courses/">
+          <h4>课程学习 · 33 页</h4>
+          <p>五门课的作业、分章复盘与模拟卷，按课件口径整理，可直接打印。</p>
+          <span>courses</span>
+        </a>
+        <a class="repo" href="https://rainyland.github.io/rainy-model-portfolio/">
+          <h4>妆面模特模卡</h4>
+          <p>四组妆造 + 单组 PDF；168cm / 52kg / 鞋码 37，武汉。</p>
+          <span>rainy-model-portfolio</span>
+        </a>
+        <a class="repo" href="https://rainyland.github.io/delivery-sop/">
+          <h4>投递 SOP</h4>
+          <p>BOSS 直聘与实习僧两条投递流程：筛岗、打招呼、定制简历、跟进复盘。</p>
+          <span>delivery-sop</span>
+        </a>
+        <a class="repo" href="https://rainyland.github.io/wuhan-chunjie-plan/">
+          <h4>2027 春节武汉接待方案</h4>
+          <p>年夜饭候选与江景酒店对比，做成三级站点可直接发给对接人。</p>
+          <span>wuhan-chunjie-plan</span>
+        </a>
+      </div>
     </div>
   </section>
 
