@@ -7,6 +7,35 @@
 <meta name="description" content="秦润林的大学生活作品集：商业实践、工作经历、AI 与项目、成长与探索。">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%2312324C'/%3E%3Ctext x='16' y='22' font-size='18' font-family='serif' fill='%23F5F1E5' text-anchor='middle'%3E秦%3C/text%3E%3C/svg%3E">
 <link rel="stylesheet" href="css/style.css">
+<style>
+  /* 首页「一眼画像」补充样式，仅本页使用 */
+  .now{
+    display:inline-flex; flex-wrap:wrap; align-items:center; gap:8px 12px;
+    margin-top:22px; padding:9px 16px; border:1px solid var(--navy);
+    border-radius:999px; font-size:13px; color:var(--navy); background:rgba(18,50,76,.04);
+  }
+  .now b{font-weight:600; letter-spacing:.08em;}
+  .stats{
+    display:grid; grid-template-columns:repeat(auto-fit,minmax(132px,1fr));
+    gap:22px 18px; margin-top:34px; padding:24px 0;
+    border-top:1px solid var(--line); border-bottom:1px solid var(--line);
+  }
+  .stat-num{font-family:var(--serif); font-size:clamp(26px,3.2vw,36px); line-height:1.1; letter-spacing:.01em;}
+  .stat-num i{font-style:normal; font-size:15px; color:var(--ink-3); margin-left:3px;}
+  .stat-lb{display:block; margin-top:6px; font-size:12.5px; color:var(--ink-3); letter-spacing:.03em;}
+  .zones-bar{padding:clamp(28px,4vw,44px) 0 0;}
+  .zones-bar .idx-head{margin-bottom:18px;}
+  .chips{display:flex; flex-wrap:wrap; gap:10px;}
+  .chip{
+    display:inline-flex; align-items:baseline; gap:8px; padding:9px 16px;
+    border:1px solid var(--line); border-radius:999px; background:var(--paper-2);
+    font-size:13.5px; color:var(--ink-2); transition:background .16s ease, color .16s ease, border-color .16s ease;
+  }
+  .chip span{font-size:11px; letter-spacing:.14em; color:var(--ink-3);}
+  .chip:hover{background:var(--navy); color:#F6F2E7; border-color:var(--navy);}
+  .chip:hover span{color:rgba(246,242,231,.7);}
+  @media (max-width:520px){ .now{border-radius:14px; font-size:12.5px;} }
+</style>
 </head>
 <body>
 
@@ -44,6 +73,19 @@
             <span>2029 届</span>
             <span>武汉</span>
           </div>
+
+          <div class="now">
+            <b>现在在找</b>
+            <span>AI 产品 / 产品助理实习 · 2027 寒假起可到岗，1–3 月全职，开学后每周 5 天</span>
+          </div>
+
+          <div class="stats" aria-label="关键数字">
+            <div><div class="stat-num">20<i>+ 家</i></div><span class="stat-lb">单日报名的探店商家</span></div>
+            <div><div class="stat-num">4<i> 个班</i></div><span class="stat-lb">每周带的助教班</span></div>
+            <div><div class="stat-num">43<i> 期</i></div><span class="stat-lb">抖音单词视频成片</span></div>
+            <div><div class="stat-num">33<i> 页</i></div><span class="stat-lb">五门课复习资料</span></div>
+            <div><div class="stat-num">8<i> 个账号</i></div><span class="stat-lb">替茶叶品牌代运营</span></div>
+          </div>
         </div>
 
         <div class="cover-r">
@@ -69,6 +111,22 @@
           </dl>
         </div>
 
+      </div>
+    </div>
+  </section>
+
+  <section class="zones-bar" aria-labelledby="zones-title">
+    <div class="wrap">
+      <div class="idx-head">
+        <h2 id="zones-title">四个分区</h2>
+        <span>ZONES · 资料都在里面</span>
+      </div>
+      <div class="chips">
+        <a class="chip" href="https://rainyland.github.io/media-practice/"><span>01</span>自媒体实践</a>
+        <a class="chip" href="https://rainyland.github.io/courses/"><span>02</span>课程学习</a>
+        <a class="chip" href="https://rainyland.github.io/rainy-model-portfolio/"><span>03</span>爱好探索</a>
+        <a class="chip" href="work.html"><span>04</span>实习经历</a>
+        <a class="chip" href="zones.html"><span>→</span>分区总览</a>
       </div>
     </div>
   </section>
